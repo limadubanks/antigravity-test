@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriGravity - Structuration Agricole & Business</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Market Ticker -->
+    <div
+        style="background: var(--color-business); color: white; overflow: hidden; padding: 8px 0; font-size: 0.9rem; white-space: nowrap; position: relative; z-index: 1000;">
+        <div style="display: inline-block; animation: ticker 20s linear infinite;">
+            <span style="margin: 0 20px;"><i class="fa-solid fa-arrow-trend-up" style="color: #25D366;"></i>
+                <strong>CACAO:</strong> 1 850 FCFA (+2.4%)</span>
+            <span style="margin: 0 20px; border-left: 1px solid rgba(255,255,255,0.3); padding-left: 20px;"><i
+                    class="fa-solid fa-minus" style="color: #FFCC00;"></i> <strong>MAÏS:</strong> 240 FCFA
+                (Stable)</span>
+            <span style="margin: 0 20px; border-left: 1px solid rgba(255,255,255,0.3); padding-left: 20px;"><i
+                    class="fa-solid fa-arrow-trend-up" style="color: #25D366;"></i> <strong>MANIOC:</strong> 150 FCFA
+                (+1.1%)</span>
+            <span style="margin: 0 20px; border-left: 1px solid rgba(255,255,255,0.3); padding-left: 20px;"><i
+                    class="fa-solid fa-rocket" style="color: var(--color-accent);"></i> <strong>AGRIGRAVITY
+                    FUND:</strong> Levée de fonds en cours (Objectif: 50M)</span>
+            <!-- Duplicate for seamless loop -->
+            <span style="margin: 0 20px; border-left: 1px solid rgba(255,255,255,0.3); padding-left: 20px;"><i
+                    class="fa-solid fa-arrow-trend-up" style="color: #25D366;"></i> <strong>CACAO:</strong> 1 850 FCFA
+                (+2.4%)</span>
+            <span style="margin: 0 20px; border-left: 1px solid rgba(255,255,255,0.3); padding-left: 20px;"><i
+                    class="fa-solid fa-minus" style="color: #FFCC00;"></i> <strong>MAÏS:</strong> 240 FCFA
+                (Stable)</span>
+        </div>
+    </div>
+    <style>
+        @keyframes ticker {
+            0% {
+                transform: translateX(100%);
+            }
+
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+    </style>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo_text.png" alt="AgriGravity Logo" style="height: 60px;">
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Accueil</a></li>
+                    <li><a href="login.html">Espace Investisseur</a></li>
+                    <li><a href="chatbot.html">Assistant IA</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="login.html" class="btn btn-primary">Accéder au Dashboard</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <!-- Hero Section -->
+    <section class="hero" style="position: relative; overflow: hidden;">
+        <div class="container"
+            style="display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 40px;">
+            <div style="flex: 1; min-width: 300px; text-align: left;">
+                <h1>Structuration Agricole et <span class="text-highlight">Opportunités Business</span></h1>
+                <p style="margin: 0 0 30px 0;">AgriGravity regroupe les producteurs, organise les volumes et connecte
+                    l'agriculture camerounaise aux marchés structurés locaux et internationaux.</p>
+                Investisseur</a>
+                <div class="hero-actions">
+                    <a href="#pitch" class="btn btn-accent">Découvrir le Projet</a>
+                    <a href="login.html" class="btn btn-primary"
+                        style="background-color: rgba(255,255,255,0.2); border: 1px solid white;">Je suis
+                        Investisseur</a>
+                </div>
+            </div>
+            <div style="flex: 0 0 300px;">
+                <img src="assets/images/assistant.png" alt="Assistant AgriGravity"
+                    style="width: 100%; height: auto; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.3));">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot CTA Banner -->
+    <section class="container" style="padding: 40px 20px;">
+        <div class="card"
+            style="background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%); color: white; text-align: center; padding: 40px; border: none;">
+            <h2 style="color: white; margin-bottom: 15px;">
+                <i class="fa-solid fa-robot"></i> Des Questions sur l'Investissement ?
+            </h2>
+            <p style="font-size: 1.1rem; margin-bottom: 25px; opacity: 0.95;">
+                Notre assistant IA est disponible 24/7 pour répondre à toutes vos questions sur les cultures, les
+                rendements, les partenariats et plus encore.
+            </p>
+            <a href="chatbot.html" class="btn"
+                style="background: white; color: var(--color-primary); font-weight: 700; padding: 15px 30px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+                <i class="fa-solid fa-comments"></i> Discuter avec l'Assistant
+            </a>
+        </div>
+    </section>
+
+    <!-- Video Presentation Section -->
+    <section class="container" style="padding: 60px 20px; text-align: center;">
+        <h2 style="margin-bottom: 20px;"><i class="fa-solid fa-play-circle" style="color: var(--color-accent);"></i>
+            Présentation du Projet</h2>
+        <div class="video-container"
+            style="max-width: 800px; margin: 0 auto; aspect-ratio: 16/9; background: #fdfdfd; border-radius: var(--radius-md); overflow: hidden; position: relative; box-shadow: var(--shadow-lg); border: 1px solid #eee;">
+            <!-- Slide 1: Introduction (Assistant) -->
+            <div class="slide active"
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; transition: opacity 1s ease; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at center, #fff, #f0f9f0);">
+                <div style="text-align: center;">
+                    <img src="assets/images/assistant.png"
+                        style="height: 250px; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.2)); margin-bottom: 20px;">
+                    <h3 style="color: var(--color-primary); font-size: 1.8rem; margin-bottom: 10px;">L'Expertise
+                        Agricole</h3>
+                    <p style="color: #666; max-width: 400px; margin: 0 auto;">Un accompagnement technique de pointe pour
+                        chaque producteur.</p>
+                </div>
+            </div>
+
+            <!-- Slide 2: Production (Icons) -->
+            <div class="slide"
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 1s ease; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at center, #fff, #fff8e1);">
+                <div style="display: flex; gap: 60px; align-items: center;">
+                    <div style="text-align: center;">
+                        <img src="assets/images/icon_maize.png"
+                            style="height: 180px; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.2));">
+                        <div style="font-weight: bold; color: var(--color-accent); margin-top: 15px;">Maïs Premium</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <img src="assets/images/icon_cocoa.png"
+                            style="height: 180px; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.2));">
+                        <div style="font-weight: bold; color: var(--color-earth); margin-top: 15px;">Cacao Export</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Vision (Logo) -->
+            <div class="slide"
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 1s ease; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at center, #fff, #eef);">
+                <div style="text-align: center;">
+                    <img src="assets/images/logo_text.png" style="height: 150px; margin-bottom: 30px;">
+                    <h3 style="color: var(--color-business); font-size: 2rem;">L'Agriculture de Demain</h3>
+                    <p style="font-size: 1.2rem; color: #555;">Structuration. Rentabilité. Avenir.</p>
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <div
+                style="position: absolute; bottom: 20px; width: 100%; display: flex; justify-content: center; gap: 10px;">
+                <span class="dot"
+                    style="height: 12px; width: 12px; background-color: #ddd; border-radius: 50%; display: inline-block;"></span>
+                <span class="dot"
+                    style="height: 12px; width: 12px; background-color: #ddd; border-radius: 50%; display: inline-block;"></span>
+                <span class="dot"
+                    style="height: 12px; width: 12px; background-color: #ddd; border-radius: 50%; display: inline-block;"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition (Pitch) -->
+    <section id="pitch" class="container" style="padding: 80px 20px;">
+        <div class="dashboard-grid">
+            <div class="card">
+                <div class="stat-icon"><i class="fa-solid fa-layer-group"></i></div>
+                <h3>Volume & <span class="text-highlight">Régularité</span></h3>
+                <p>Nous transformons une production dispersée en volumes fiables et planifiés pour les gros acheteurs.
+                </p>
+            </div>
+            <div class="card">
+                <div class="stat-icon"><i class="fa-solid fa-barcode"></i></div>
+                <h3>Traçabilité <span class="text-highlight">Totale</span></h3>
+                <p>De la semence à la livraison, nous garantissons l'origine et la qualité de chaque produit.</p>
+            </div>
+            <div class="card">
+                <div class="stat-icon"><i class="fa-solid fa-handshake"></i></div>
+                <h3>Partenariats Stratégiques</h3>
+                <p>Collaboration avec les acteurs clés : Logistique (Bolloré), Export et Transformation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Crops -->
+    <section class="container" style="padding-bottom: 80px;">
+        <h2 style="text-align: center; margin-bottom: 40px;">Nos Filières Stratégiques</h2>
+        <div class="dashboard-grid">
+            <!-- Maize -->
+            <div class="card" style="text-align: center;">
+                <img src="assets/images/icon_maize.png" alt="Maïs"
+                    style="width: 80px; height: 80px; margin-bottom: 20px;">
+                <h3>Maïs</h3>
+                <p>Filière locale et transformation animale ou humaine.</p>
+            </div>
+            <!-- Cassava -->
+            <div class="card" style="text-align: center;">
+                <img src="assets/images/icon_cassava.png" alt="Manioc"
+                    style="width: 80px; height: 80px; margin-bottom: 20px;">
+                <h3>Manioc</h3>
+                <p>Transformation en bâtons, farine et amidon.</p>
+            </div>
+            <!-- Cocoa -->
+            <div class="card" style="text-align: center;">
+                <img src="assets/images/icon_cocoa.png" alt="Cacao"
+                    style="width: 80px; height: 80px; margin-bottom: 20px;">
+                <h3>Cacao</h3>
+                <p>Le produit roi pour l'exportation internationale.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Gallery -->
+    <section class="container" style="padding-bottom: 80px;">
+        <h2 style="text-align: center; margin-bottom: 40px;">Plan d'Aménagement <span
+                class="text-highlight">Projeté</span></h2>
+        <div class="digital-plan"
+            style="max-width: 600px; margin: 0 auto; background: #eef5ee; border: 2px solid var(--color-primary); border-radius: var(--radius-md); padding: 20px; position: relative; box-shadow: var(--shadow-lg);">
+            <!-- Grid overlay -->
+            <div
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-image: linear-gradient(var(--color-secondary) 1px, transparent 1px), linear-gradient(90deg, var(--color-secondary) 1px, transparent 1px); background-size: 40px 40px; opacity: 0.1; pointer-events: none;">
+            </div>
+
+            <h3
+                style="text-align: center; color: var(--color-primary); margin-bottom: 20px; font-size: 1.2rem; text-transform: uppercase; letter-spacing: 1px;">
+                <i class="fa-solid fa-map-location-dot"></i> Plan Digital 6 Ha
+            </h3>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; position: relative; z-index: 2;">
+                <!-- Zone Nord: Maïs -->
+                <div
+                    style="background: rgba(255, 255, 255, 0.8); padding: 15px; border-radius: 8px; border: 1px dashed var(--color-accent); text-align: center;">
+                    <div style="font-weight: bold; color: var(--color-accent); margin-bottom: 5px;">Zone Nord (2 Ha)
+                    </div>
+                    <img src="assets/images/icon_maize.png"
+                        style="height: 50px; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));">
+                    <div style="font-size: 0.9rem; color: #555;">Culture Maïs Hybride</div>
+                </div>
+
+                <!-- Zone Sud: Cacao -->
+                <div
+                    style="background: rgba(255, 255, 255, 0.8); padding: 15px; border-radius: 8px; border: 1px dashed var(--color-earth); text-align: center;">
+                    <div style="font-weight: bold; color: var(--color-earth); margin-bottom: 5px;">Zone Sud (3 Ha)</div>
+                    <img src="assets/images/icon_cocoa.png"
+                        style="height: 50px; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));">
+                    <div style="font-size: 0.9rem; color: #555;">Cacao Haute Qualité</div>
+                </div>
+
+                <!-- Zone Ouest: Manioc & Bananes -->
+                <div
+                    style="grid-column: span 2; background: rgba(255, 255, 255, 0.8); padding: 15px; border-radius: 8px; border: 1px dashed var(--color-primary); text-align: center; display: flex; align-items: center; justify-content: space-around;">
+                    <div style="text-align: left;">
+                        <div style="font-weight: bold; color: var(--color-primary); margin-bottom: 5px;">Zone Mixte (1
+                            Ha)</div>
+                        <div style="font-size: 0.9rem; color: #555;">Manioc & Bananiers</div>
+                    </div>
+                    <img src="assets/images/icon_cassava.png"
+                        style="height: 50px; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));">
+                </div>
+            </div>
+        </div>
+        <p style="text-align: center; color: var(--color-text-muted); margin-top: 20px; font-style: italic;">
+            Vue détaillée de la répartition des cultures
+        </p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" style="background-color: var(--color-bg); padding: 80px 0;">
+        <div class="container">
+            <div class="card" style="border-left: 5px solid var(--color-primary);">
+                <h2 style="margin-bottom: 20px;">Notre Histoire & Mission</h2>
+                <p style="font-size: 1.1rem; color: #555; margin-bottom: 15px;">
+                    <strong style="color: var(--color-primary);">AgriGravity</strong> transforme le potentiel agricole
+                    du Cameroun en force économique.
+                </p>
+                <p style="margin-bottom: 15px;">
+                    <strong>Notre Rôle :</strong> Développeurs de croissance, pas simples intermédiaires.
+                </p>
+                <p>
+                    <strong>Notre Promesse :</strong> De la semence à la vente, nous structurons tout pour votre
+                    rentabilité.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="background-color: var(--color-white); padding: 80px 0;">
+        <div class="container" style="text-align: center;">
+            <h2 style="margin-bottom: 40px;">Contactez-nous</h2>
+            <div class="card" style="max-width: 600px; margin: 0 auto; display: inline-block; width: 100%;">
+                <div style="font-size: 1.2rem; font-weight: 700; color: var(--color-primary); margin-bottom: 10px;">
+                    Stephane Negrou
+                </div>
+                <div style="color: var(--color-text-muted); margin-bottom: 30px;">
+                    Porteur du Projet AgriGravity
+                </div>
+
+                <div style="display: flex; justify-content: center; gap: 30px; font-size: 2rem;">
+                    <a href="#" style="color: #E1306C; transition: transform 0.3s;"
+                        onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" style="color: #000000; transition: transform 0.3s;"
+                        onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                    <a href="#" style="color: #25D366; transition: transform 0.3s;"
+                        onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 AgriGravity Cameroun. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Chat Toggle -->
+    <a href="chatbot.html" class="floating-chat-btn" title="Besoin d'aide ?">
+        <i class="fa-solid fa-robot"></i>
+        <div class="badge">1</div>
+        <div class="chat-tooltip">Besoin d'aide ? Discutez avec moi !</div>
+    </a>
+
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>
